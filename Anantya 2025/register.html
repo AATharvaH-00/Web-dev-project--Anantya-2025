@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register - Anantya 2025</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">Anantya 2025</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="register.html" class="btn">Register</a></li>
+    </ul>
+  </nav>
+  <section class="form-section">
+    <h2>Event Registration</h2>
+    <form id="registrationForm">
+      <label>Full Name:</label>
+      <input type="text" name="name" required>
+      <label>Email:</label>
+      <input type="email" name="email" required>
+      <label>Phone Number:</label>
+      <input type="tel" name="phone" pattern="[0-9]{10}" required>
+      <label>Department/Branch:</label>
+      <input type="text" name="department" required>
+      <label>Year of Study:</label>
+      <select name="year" required>
+        <option value="">Select Year</option>
+        <option>FE</option>
+        <option>SE</option>
+        <option>TE</option>
+        <option>BE</option>
+      </select>
+      <button type="submit" class="btn">Submit Registration</button>
+    </form>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
